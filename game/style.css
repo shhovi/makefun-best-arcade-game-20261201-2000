@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.stage {
+  line-height: 0;
+}
+
+canvas {
+  display: block;
+  width: 960px;
+  height: 640px;
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #070b18;
+  outline: none;
+  cursor: crosshair;
+}
